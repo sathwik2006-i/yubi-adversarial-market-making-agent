@@ -1,11 +1,18 @@
+
 # Problem 3 — Adversarial Market-Making Agent
 
-Candidate Name: SATHWIK
-Institution & Roll Identifier:VIT-AP| 23BCE8169
-GitHub Repository Link: https://github.com/sathwik2006-i/yubi-adversarial-market-making-agent.git
-Target Commit Hash: To be provided separately after pushing.
+| Candidate Details | Information |
+|---|---|
+| **Candidate Name** | SATHWIK |
+| **Institution** | VIT-AP |
+| **Roll Number** | 23BCE8169 |
+| **GitHub Repository** | [View Repository](https://github.com/sathwik2006-i/yubi-adversarial-market-making-agent) |
+| **Target Commit Hash** | ca9c959420b61156a9265b2b750e1a47ea45e5af |
+
+---
 
 ## 1. Problem Definition
+
 
 Build an event-driven market-making agent that generates two-sided quotes while controlling inventory and exposure to adverse selection, volatility and toxic order flow. Correctness includes reliable order and position state as acknowledgements, rejections, partial/full fills, duplicate executions and cancellation events arrive.
 
