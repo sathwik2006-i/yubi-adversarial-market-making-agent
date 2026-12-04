@@ -1,0 +1,3 @@
+{"type":"book_update","timestamp":1000,"symbol":"YUBI","bids":[{"price":99.95,"size":20}],"asks":[{"price":100.05,"size":18}],"trades":[],"inventory":0,"cash":10000.0}
+{"type":"book_update","timestamp":1010,"symbol":"YUBI","bids":[{"price":99.96,"size":24}],"asks":[{"price":100.06,"size":16}],"trades":[{"price":100.06,"size":5,"is_buy":true}],"inventory":0,"cash":10000.0}
+{"type":"book_update","timestamp":1020,"symbol":"YUBI","bids":[{"price":99.97,"size":22}],"asks":[{"price":100.07,"size":15}],"trades":[{"price":99.97,"size":4,"is_buy":false}],"inventory":0,"cash":10000.0}
